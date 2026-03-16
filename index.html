@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- tailwind css -->
      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
      <!-- daisyUI -->
       <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -15,27 +17,36 @@
         <!-- my-[60px] mx-[245px]  -->
         <!-- header section -->
          <header>
+            <div>
         <h1 class="text-2xl font-bold text-black">Job Application Tracker</h1>
-        <div class="mt-6 flex flex-row">
-            <div class="  bg-white border border-gray w-[360px] h-[97px] px-[20px] py-[20px] mr-4">
+        <div class="mt-6 flex flex-row w-full">
+            <div class="bg-white border border-gray w-[390px] h-[97px] px-[20px] py-[20px] mr-4">
             <p>Total</p>
             <p class="text-2xl font-bold">8</p>         
             </div>
-            <div class=" bg-white border border-gray w-[360px] h-[97px] px-[20px] py-[20px] mr-4">
+            <div class=" bg-white border border-gray w-[390px] h-[97px] px-[20px] py-[20px] mr-4">
             <p>Interview</p>
             <p class="text-2xl font-bold text-green-600">0</p>         
             </div>
-            <div class="bg-white border border-gray w-[360px] h-[97px] px-[20px] py-[20px]">
+            <div class="bg-white border border-gray w-[390px] h-[97px] px-[20px] py-[20px]">
             <p class="">Rejected</p>
             <p class="text-2xl font-bold text-red-600">0</p>         
             </div>
         </div>
+    </div>
         </header>
 
-        <!-- Josbs section -->
+        <hr class="mt-[30px] mb-[30px] text-gray-300">
 
-        <div>
-            <h3 class="text-xl font-bold mt-[30px] ml-[24px] mb-4">Available Jobs</h3>
+        <!-- Josbs section -->
+         <!-- text-xl font-bold mt-[30px] ml-[24px] mb-4 -->
+
+        <div> 
+            <div class="flex space-x-[1000px] mt-[30px]  mb-4">
+                <h3 class="text-xl font-bold">Available Jobs</h3>
+                <p>8 jobs</p>
+            </div>
+            
             <div class="flex flex-row gap-3 mt-4">
             <button class="btn bg-primary">All</button>
             <button class="btn">Interview</button>
@@ -44,7 +55,8 @@
         </div>
 
         <!-- job cards -->
-         <div class=" bg-white mt-10 border border-gray-400 p-[24px]">
+         <section class=" bg-white mt-10 border border-gray-400 p-[24px] flex space-x-[500px]" >
+         <div>
             <h4 class="text-md font-bold">Mobile First Crop</h4>
             <p class="text-gray-400 mb-4 ">Reacti Native Developer</p>
             <p class="text-gray-400 text-sm">Remote . Full-time . $13000-$17500</p>
@@ -55,9 +67,11 @@
                 <button class="btn border border-red-500 text-red-500">REJECTED</button>
             </div>
          </div>
-
+         <div><button class=" border rounded-full p-1"><i class="fa-regular fa-trash-can"></i></button></div>
+         </section>
          <!-- job 2 -->
-           <div class=" bg-white mt-10 border border-gray-400 p-[24px]">
+            <section class=" bg-white mt-10 border border-gray-400 p-[24px] flex space-x-[500px]" >
+         <div>
             <h4 class="text-md font-bold">Mobile First Crop</h4>
             <p class="text-gray-400 mb-4 ">Reacti Native Developer</p>
             <p class="text-gray-400 text-sm">Remote . Full-time . $13000-$17500</p>
@@ -68,8 +82,11 @@
                 <button class="btn border border-red-500 text-red-500">REJECTED</button>
             </div>
          </div>
+         <div><button class=" border rounded-full p-1"><i class="fa-regular fa-trash-can"></i></button></div>
+         </section>
          <!-- job 3 -->
-         <div class=" bg-white mt-10 border border-gray-400 p-[24px]">
+          <section class=" bg-white mt-10 border border-gray-400 p-[24px] flex space-x-[500px]" >
+         <div>
             <h4 class="text-md font-bold">Mobile First Crop</h4>
             <p class="text-gray-400 mb-4 ">Reacti Native Developer</p>
             <p class="text-gray-400 text-sm">Remote . Full-time . $13000-$17500</p>
@@ -80,8 +97,11 @@
                 <button class="btn border border-red-500 text-red-500">REJECTED</button>
             </div>
          </div>
+         <div><button class=" border rounded-full p-1"><i class="fa-regular fa-trash-can"></i></button></div>
+         </section>
          <!-- job 4 -->
-           <div class=" bg-white mt-10 border border-gray-400 p-[24px]">
+            <section class=" bg-white mt-10 border border-gray-400 p-[24px] flex space-x-[500px]" >
+         <div>
             <h4 class="text-md font-bold">Mobile First Crop</h4>
             <p class="text-gray-400 mb-4 ">Reacti Native Developer</p>
             <p class="text-gray-400 text-sm">Remote . Full-time . $13000-$17500</p>
@@ -92,8 +112,11 @@
                 <button class="btn border border-red-500 text-red-500">REJECTED</button>
             </div>
          </div>
+         <div><button class=" border rounded-full p-1"><i class="fa-regular fa-trash-can"></i></button></div>
+         </section>
          <!-- job 5 -->
-           <div class=" bg-white mt-10 border border-gray-400 p-[24px]">
+        <section class=" bg-white mt-10 border border-gray-400 p-[24px] flex space-x-[500px]" >
+         <div>
             <h4 class="text-md font-bold">Mobile First Crop</h4>
             <p class="text-gray-400 mb-4 ">Reacti Native Developer</p>
             <p class="text-gray-400 text-sm">Remote . Full-time . $13000-$17500</p>
@@ -104,8 +127,11 @@
                 <button class="btn border border-red-500 text-red-500">REJECTED</button>
             </div>
          </div>
+         <div><button class=" border rounded-full p-1"><i class="fa-regular fa-trash-can"></i></button></div>
+         </section>
          <!-- job 6 -->
-           <div class=" bg-white mt-10 border border-gray-400 p-[24px]">
+           <section class=" bg-white mt-10 border border-gray-400 p-[24px] flex space-x-[500px]" >
+         <div>
             <h4 class="text-md font-bold">Mobile First Crop</h4>
             <p class="text-gray-400 mb-4 ">Reacti Native Developer</p>
             <p class="text-gray-400 text-sm">Remote . Full-time . $13000-$17500</p>
@@ -116,8 +142,11 @@
                 <button class="btn border border-red-500 text-red-500">REJECTED</button>
             </div>
          </div>
+         <div><button class=" border rounded-full p-1"><i class="fa-regular fa-trash-can"></i></button></div>
+         </section>
          <!-- job 7 -->
-          <div class=" bg-white mt-10 border border-gray-400 p-[24px]">
+           <section class=" bg-white mt-10 border border-gray-400 p-[24px] flex space-x-[500px]" >
+         <div>
             <h4 class="text-md font-bold">Mobile First Crop</h4>
             <p class="text-gray-400 mb-4 ">Reacti Native Developer</p>
             <p class="text-gray-400 text-sm">Remote . Full-time . $13000-$17500</p>
@@ -128,8 +157,11 @@
                 <button class="btn border border-red-500 text-red-500">REJECTED</button>
             </div>
          </div>
+         <div><button class=" border rounded-full p-1"><i class="fa-regular fa-trash-can"></i></button></div>
+         </section>
          <!-- job 8 -->
-           <div class=" bg-white mt-10 border border-gray-400 p-[24px]">
+         <section class=" bg-white mt-10 border border-gray-400 p-[24px] flex space-x-[500px]" >
+         <div>
             <h4 class="text-md font-bold">Mobile First Crop</h4>
             <p class="text-gray-400 mb-4 ">Reacti Native Developer</p>
             <p class="text-gray-400 text-sm">Remote . Full-time . $13000-$17500</p>
@@ -140,13 +172,19 @@
                 <button class="btn border border-red-500 text-red-500">REJECTED</button>
             </div>
          </div>
+         <div><button class=" border rounded-full p-1"><i class="fa-regular fa-trash-can"></i></button></div>
+         </section>
 
 
          <!-- Next page -->
+          <hr class="mt-[30px] mb-[30px] text-gray-300">
          <div class="mb-[60px]">
-            <h3 class="text-xl font-bold mt-[30px]  mb-6">Available Jobs</h3>
+            <div class="flex space-x-[1000px] mt-[30px]  mb-4">
+                <h3 class="text-xl font-bold">Available Jobs</h3>
+                <p>0 jobs</p>
+            </div>
             <div class="flex flex-row gap-3 mt-4 mb-4">
-            <button class="btn bg-primary">All</button>
+            <button class="btn">All</button>
             <button class="btn">Interview</button>
             <button class="btn">Rejected</button>
             </div>
